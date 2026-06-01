@@ -2,6 +2,11 @@
 
 ---
 
+## Week 6 - June 1, 2026
+Added the IoT Classifier navigation link to DashboardLayout under the admin section. Reviewed the admin routing structure to confirm the new tab integrates cleanly with the existing role-based navigation and does not affect analyst or viewer routes.
+
+---
+
 ## Week 5 - May 9, 2026
 Set up the React and Vite frontend project with Tailwind CSS and configured the Vite proxy to route API calls to the FastAPI backend. Built the landing page, login page with password reveal toggle, and the shared dashboard layout component with role-based sidebar navigation. Designed the UI system using IBM Plex fonts and a navy color palette to give the platform a clinical, professional security tool aesthetic. Configured client-side routing with protected routes that redirect based on user role.
 

@@ -2,6 +2,11 @@
 
 ---
 
+## Week 6 - June 1, 2026
+Coordinated the IoT malware detection integration across the team. Reviewed the multi-modal LightGBM classification approach and validated the feature fusion strategy used in the notebook across pcap, SAR, and strace modalities. Aligned the team on how IoT-sourced alerts fit into the existing alert model and reviewed the severity mapping logic for each malware family before implementation.
+
+---
+
 ## Week 5 - May 9, 2026
 Coordinated the full development kickoff for the week. Finalized the AI triage prompt architecture and designed the context-aware triage system that passes surrounding log lines to the LLM for more informed analysis. Tested the end-to-end flow from log upload through anomaly detection to AI triage output. Validated the integration between the Ollama local model and the FastAPI backend, and worked with SD on resolving the model connection issue.
 

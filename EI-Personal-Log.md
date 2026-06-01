@@ -2,6 +2,11 @@
 
 ---
 
+## Week 6 - June 1, 2026
+Implemented the POST /ingest/iot endpoint that accepts a behavioral feature vector, runs classification through the IoT classifier service, and creates an Alert record with the predicted family and severity. Added the GET /ingest/iot/status endpoint that reports whether the LightGBM model artifacts are loaded. Implemented the severity mapping logic that derives alert severity from the predicted family and confidence score. Updated the admin audit log endpoint to include malware_family in its response payload.
+
+---
+
 ## Week 5 - May 9, 2026
 Implemented the analyst backend endpoints including alert listing, log retrieval by ID, triage history, and the alert triage submission endpoint. Built the viewer endpoints for the stats dashboard and read-only alert listing. Developed the external log ingest API endpoint at POST /ingest/logs that allows authenticated external applications to push log content directly to the platform, triggering anomaly detection automatically on arrival.
 

@@ -2,6 +2,11 @@
 
 ---
 
+## Week 6 - June 1, 2026
+Built the IoT Classifier component in the Admin dashboard including a model status indicator, a JSON feature payload textarea, a submit button, and a results panel showing the predicted family, confidence score, and per-class probability bars. Added the FamilyBadge component and a FAMILY column to the Audit Log table with distinct color coding per malware family. Updated the Analyst dashboard to surface the malware_family field on IoT-sourced alerts.
+
+---
+
 ## Week 5 - May 9, 2026
 Built all three role-based dashboards for the frontend. The Admin dashboard covers platform overview stats, user management with inline user creation and deletion, log file upload, and audit log view. The Analyst dashboard covers active alert listing with clickable rows, log explorer, triage console with AI response display, and triage history. The Viewer dashboard covers a read-only stats overview and a triaged alerts table. All pages follow the shared design system and connect to the backend via an Axios API service layer with JWT auth headers.
 

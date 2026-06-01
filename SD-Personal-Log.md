@@ -1,5 +1,9 @@
 # SD - Personal Log
 
+---
+
+## Week 6 - June 1, 2026
+Executed the full iot_malware_detection.ipynb training pipeline on the CIC-YNU-IoTMal dataset. Ran data cleaning, zero-variance feature removal, gain-based feature selection, and trained the LightGBM fusion model across all four architectures. Validated classification performance across all five malware families on the held-out test set. Exported iot_fusion_model.txt and iot_meta.json to backend/app/ml_artifacts/ and verified end-to-end classification against the live backend.
 
 ## Week 5 - May 9, 2026
 Performed end-to-end validation from log ingest → anomaly detection → AI triage; refined prompts and documented recommended improvements.
